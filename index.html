@@ -3,7 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dayman Harold Aloyan</title>
+<title>Dayman Harold Aloyan | Brand design and video editing, Cebu</title>
+<meta name="description" content="Brand design, launch graphics and short-form video by Dayman Harold Aloyan, a designer in Cebu. Watch the edits, see the work, start a project.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://dayman-portfolio.vercel.app/">
+<meta property="og:title" content="Dayman Harold Aloyan | Brand design and video editing">
+<meta property="og:description" content="Brand design, launch graphics and short-form video by Dayman Harold Aloyan, a designer in Cebu. Watch the edits, see the work, start a project.">
+<meta property="og:image" content="https://dayman-portfolio.vercel.app/m/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%23121211'/%3E%3Ctext x='50' y='72' font-size='64' text-anchor='middle' fill='%23E5332A'%3E%E2%9C%B8%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
@@ -256,13 +263,80 @@ h2.d{position:relative;display:inline-block}
 @media(max-width:900px){.fl:nth-child(n+5){display:none}}
 @media(max-width:600px){.floaters,.drag{display:none}.stickrow{height:auto}.hello{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.scr path{stroke-dashoffset:0}}
+
+/* ---- v3: video, services, brief ---- */
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;white-space:nowrap;background:#d42a22}
+.btn.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.go{display:flex;flex-wrap:wrap;gap:12px}
+.pitch{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px clamp(24px,5vw,72px);align-items:end;margin:22px 0 18px}
+.say{font-size:clamp(30px,3.9vw,54px);font-weight:800;font-variation-settings:"wdth" 108;line-height:1.02;letter-spacing:-.035em;text-wrap:balance}
+.ask p{margin-bottom:16px;max-width:52ch;font-size:17px;line-height:1.45}
+#about .hello{padding:clamp(48px,6vw,80px) 0 30px}
+.clip{position:relative;aspect-ratio:9/16;background:#000;overflow:hidden}
+.clip video{width:100%;height:100%;object-fit:cover}
+.clip.live video{object-fit:contain}
+.play{position:absolute;inset:0;width:100%;border:0;background:linear-gradient(transparent 70%,rgba(0,0,0,.5));cursor:pointer;color:#fff;display:flex;align-items:flex-end;padding:16px;gap:10px;font:700 15px "Archivo",sans-serif}
+.play:focus-visible{outline-offset:-5px;outline-color:#fff}
+.play svg{width:44px;height:44px;padding:11px;border-radius:50%;background:#d42a22;transition:transform .25s cubic-bezier(.3,1.8,.5,1)}
+.play span{align-self:flex-end;line-height:44px;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+.play:hover svg{transform:scale(1.18) rotate(-6deg)}
+.clip.live .play{display:none}
+.vrow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2vw,28px);align-items:start}
+.vcard .clip{border:8px solid #fff;box-shadow:0 1px 2px rgba(0,0,0,.12),0 18px 32px -18px rgba(0,0,0,.45)}
+.vcard .play{padding:12px}
+.vcard figcaption{padding:16px 4px 0}
+.vcard b{font-size:20px;font-weight:800;letter-spacing:-.02em;line-height:1.2;display:block}
+.vcard p{color:#46453f;margin-top:6px;font-size:15px;line-height:1.45}
+.vcard .for{color:var(--ink)}
+.for .hand{color:#c4261e;font-size:22px;line-height:1;margin-right:4px}
+.stickcta{display:none}
+@media(max-width:900px){
+  nav .wrap{flex-wrap:wrap;height:auto;gap:0 16px;padding-top:9px}
+  .links{display:flex;order:3;width:calc(100% + 8vw);margin:0 -4vw;padding:0 4vw;overflow-x:auto;scrollbar-width:none;white-space:nowrap}
+  .links::-webkit-scrollbar{display:none}
+  html{scroll-padding-top:106px}
+  .vrow{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:40px}
+}
+@media(max-width:700px){
+  .pitch{grid-template-columns:minmax(0,1fr)}
+  .vrow{grid-template-columns:repeat(4,72vw);overflow-x:auto;scroll-snap-type:x mandatory;margin-left:-4vw;margin-right:-4vw;padding:12px 5vw 16px;scroll-padding:5vw}
+  .vcard{scroll-snap-align:start}
+  .stickcta{display:flex;position:fixed;left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom));height:52px;align-items:center;justify-content:center;background:var(--ink);color:#fff;border-radius:99px;font-weight:700;border:2px solid #fff;text-decoration:none;z-index:55;box-shadow:0 10px 24px -8px rgba(0,0,0,.5);transform:translateY(90px);visibility:hidden;transition:transform .3s,visibility .3s}
+  .stickcta.on{transform:none;visibility:visible}
+}
+html{overflow-x:clip}
+#copy{background:var(--red)}
+#video .head .hand{max-width:none}
+#video{background:#d42a22;color:#fff;padding:clamp(64px,7vw,104px) 0 clamp(72px,8vw,116px)}
+.vwrap{max-width:1560px;margin:0 auto;padding:0 max(2.4vw,16px)}
+#video h2.d{font-size:clamp(48px,7.6vw,104px)}
+#video .head{align-items:center;margin-bottom:clamp(36px,4vw,56px)}
+#video .head .hand{color:#fff;font-size:clamp(26px,2.6vw,36px)}
+#video .scr path{stroke:var(--ink)}
+#video .vcard .clip{border-width:10px}
+.solo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:clamp(32px,6vw,100px);align-items:center;max-width:1240px;padding:0 max(4vw,16px)}
+.solo .hand{font-size:clamp(26px,2.6vw,36px);margin-top:38px;transform:rotate(-2deg);transform-origin:left}
+.solo h3{font-size:clamp(24px,2.4vw,32px);font-weight:800;letter-spacing:-.02em;margin-top:44px}
+.solo .vtxt>p:last-child{font-size:18px;line-height:1.5;max-width:38ch;margin-top:8px}
+@media(max-width:700px){.solo{grid-template-columns:minmax(0,1fr);gap:34px}.solo .hand{margin-top:26px}.solo h3{margin-top:24px}}
+#video .play svg{width:64px;height:64px;padding:17px;background:var(--ink)}
+#video .play span{line-height:64px;font-size:17px}
+#video .vcard b{font-size:clamp(20px,1.8vw,26px)}
+#video .vcard p,#video .for .hand{color:#fff}
+#video .vcard p{font-size:16px}
+.pg .fl{position:static;width:auto;background:none;box-shadow:none;padding:10px 0 0;animation:none;cursor:inherit;touch-action:auto}
+.jump .w{display:inline-block;white-space:nowrap}
+.jump .w:hover{transform:none;color:inherit}
+@media(max-width:600px){footer h2.d{font-size:min(10.6vw,56px)}}
+.links a{flex:none}
 </style>
 </head>
 <body class="paper">
 <div id="bar"></div>
 <nav><div class="wrap">
   <a class="logo" href="#top">DHA<span class="red">.</span></a>
-  <div class="links"><a href="#work">Work</a><a href="#campaigns">Campaigns</a><a href="#illustration">Illustration</a><a href="#motion">Motion</a><a href="#social">Social</a><a href="#services">Services</a></div>
+  <div class="links"><a href="#about">About</a><a href="#work">Design</a><a href="#video">Video</a><a href="#motion">Motion</a><a href="#illustration">Illustration</a><a href="#social">Social</a><a href="#services">Services</a></div>
   <a class="avail" href="#contact"><i></i>Open for projects</a>
 </div></nav>
 
@@ -274,6 +348,11 @@ h2.d{position:relative;display:inline-block}
     <span style="--i:6">L</span><span style="--i:7">I</span><span style="--i:8">O</span>
   </h1>
   <div class="sig hand"><svg viewBox="0 0 46 52" fill="none" stroke="#121211" stroke-width="2.2" stroke-linecap="round"><path d="M10 50 C 4 34, 8 16, 24 6"/><path d="M14 9 L 24 6 L 22 16"/></svg><span>Dayman Harold Aloyan</span></div>
+  <div class="pitch">
+    <p class="say">I design your brand, then I make it move.</p>
+    <div class="ask"><p>Logos, launch graphics and short-form video for startups, Web3 teams and local businesses. One designer, from first sketch to final cut.</p>
+    <div class="go"><a class="btn" href="#contact">Start a project</a><a class="btn ghost" href="#work">See my work</a></div></div>
+  </div>
   <div class="stickrow">
     <div class="glyphs" aria-hidden="true"><span>✸</span><span>✦</span><span>♣</span></div>
     <p class="drag hand">psst, drag the stickers around ↔</p>
@@ -287,6 +366,9 @@ h2.d{position:relative;display:inline-block}
     <div class="pf"><b class="d" data-n="1.3" data-s="M">1.3M</b><span>views on a single edit</span></div>
   </div>
 
+</header>
+
+<section id="about"><div class="wrap">
   <div class="hello">
     <div>
       <h2 class="d">Hello</h2>
@@ -312,7 +394,7 @@ h2.d{position:relative;display:inline-block}
       <div class="tools"><span>Illustrator</span><span>Photoshop</span><span>Figma</span><span>Procreate</span><span>Canva</span><span>DaVinci Resolve</span><span>CapCut</span><span>Filmora</span></div>
     </div>
   </div>
-</header>
+</div></section>
 
 <div class="tapes" aria-hidden="true">
   <div class="tape1"><div class="trk d" data-dir="1"></div></div>
@@ -322,23 +404,23 @@ h2.d{position:relative;display:inline-block}
 <section class="sec" id="work"><div class="wrap">
   <div class="head"><div><span class="k">Graphic design</span><h2 class="d">Stuff that<br>gets clicked</h2></div><p class="hand">launch posts, banners and key visuals for Web3 brands + events</p></div>
   <div class="board">
-    <div class="card c8 zoom" style="--r:-1deg" data-src="m/plasma_header.jpg"><img src="m/plasma_header.jpg" alt="Plasma One app header with phone mockup" style="aspect-ratio:3/1"><span class="cap">Plasma: social header</span></div>
+    <div class="card c8 zoom" style="--r:-1deg" data-src="m/plasma_header.jpg"><img loading="lazy" src="m/plasma_header.jpg" alt="Plasma One app header with phone mockup" style="aspect-ratio:3/1"><span class="cap">Plasma: social header</span></div>
     <div class="note c4">Plasma: clean, premium, lots of breathing room<svg viewBox="0 0 60 40" fill="none" stroke="#E5332A" stroke-width="2.2" stroke-linecap="round"><path d="M56 6 C 40 30, 20 34, 6 26"/><path d="M14 20 L 6 26 L 15 32"/></svg></div>
-    <div class="card c5 zoom" style="--r:1.5deg" data-src="m/plasma_tweet.jpg"><img src="m/plasma_tweet.jpg" alt="Plasma 'This is the final tweet' announcement" style="aspect-ratio:16/9"><span class="cap">Plasma: announcement</span></div>
-    <div class="card c4 zoom" style="--r:-2deg" data-src="m/plasma_collab.jpg"><img src="m/plasma_collab.jpg" alt="Plasma now available in Tangem" style="aspect-ratio:1"><span class="cap">Plasma × Tangem</span></div>
-    <div class="card c3 zoom" style="--r:2deg" data-src="m/plasma_claude.jpg"><img src="m/plasma_claude.jpg" alt="Plasma One 10% cashback poster" style="aspect-ratio:4/5"><span class="cap">Plasma One: cashback</span></div>
-    <div class="card c6 zoom" style="--r:1deg" data-src="m/zentry_nexus.jpg"><img src="m/zentry_nexus.jpg" alt="Zentry Nexus rewards distributed" style="aspect-ratio:16/9"><span class="cap">Zentry: Nexus rewards</span></div>
-    <div class="card c6 zoom" style="--r:-1.5deg" data-src="m/zentry_terminal.jpg"><img src="m/zentry_terminal.jpg" alt="Zentry Terminal access granted" style="aspect-ratio:16/9"><span class="cap">Zentry: Terminal whitelist</span></div>
-    <div class="card c3 zoom" style="--r:-2deg" data-src="m/archcon_meet.jpg"><img src="m/archcon_meet.jpg" alt="ArchCon 2023 meet and greet schedule" style="aspect-ratio:4/5;object-position:top"><span class="cap">ArchCon 2023: schedule</span></div>
-    <div class="card c4 zoom" style="--r:1deg" data-src="m/archcon_event.jpg"><img src="m/archcon_event.jpg" alt="ArchCon 2023 event directory" style="aspect-ratio:1"><span class="cap">ArchCon 2023: event map</span></div>
-    <div class="card c5 zoom" style="--r:-1deg" data-src="m/archcon_food.jpg"><img src="m/archcon_food.jpg" alt="ArchCon 2023 food hall directory" style="aspect-ratio:1.3"><span class="cap">ArchCon 2023: food hall</span></div>
+    <div class="card c5 zoom" style="--r:1.5deg" data-src="m/plasma_tweet.jpg"><img loading="lazy" src="m/plasma_tweet.jpg" alt="Plasma 'This is the final tweet' announcement" style="aspect-ratio:16/9"><span class="cap">Plasma: announcement</span></div>
+    <div class="card c4 zoom" style="--r:-2deg" data-src="m/plasma_collab.jpg"><img loading="lazy" src="m/plasma_collab.jpg" alt="Plasma now available in Tangem" style="aspect-ratio:1"><span class="cap">Plasma × Tangem</span></div>
+    <div class="card c3 zoom" style="--r:2deg" data-src="m/plasma_claude.jpg"><img loading="lazy" src="m/plasma_claude.jpg" alt="Plasma One 10% cashback poster" style="aspect-ratio:4/5"><span class="cap">Plasma One: cashback</span></div>
+    <div class="card c6 zoom" style="--r:1deg" data-src="m/zentry_nexus.jpg"><img loading="lazy" src="m/zentry_nexus.jpg" alt="Zentry Nexus rewards distributed" style="aspect-ratio:16/9"><span class="cap">Zentry: Nexus rewards</span></div>
+    <div class="card c6 zoom" style="--r:-1.5deg" data-src="m/zentry_terminal.jpg"><img loading="lazy" src="m/zentry_terminal.jpg" alt="Zentry Terminal access granted" style="aspect-ratio:16/9"><span class="cap">Zentry: Terminal whitelist</span></div>
+    <div class="card c3 zoom" style="--r:-2deg" data-src="m/archcon_meet.jpg"><img loading="lazy" src="m/archcon_meet.jpg" alt="ArchCon 2023 meet and greet schedule" style="aspect-ratio:4/5;object-position:top"><span class="cap">ArchCon 2023: schedule</span></div>
+    <div class="card c4 zoom" style="--r:1deg" data-src="m/archcon_event.jpg"><img loading="lazy" src="m/archcon_event.jpg" alt="ArchCon 2023 event directory" style="aspect-ratio:1"><span class="cap">ArchCon 2023: event map</span></div>
+    <div class="card c5 zoom" style="--r:-1deg" data-src="m/archcon_food.jpg"><img loading="lazy" src="m/archcon_food.jpg" alt="ArchCon 2023 food hall directory" style="aspect-ratio:1.3"><span class="cap">ArchCon 2023: food hall</span></div>
   </div>
 
-  <div class="head" style="margin-top:110px"><div><span class="k">Brand identity</span><h2 class="d">Logos with<br>a backstory</h2></div><p class="hand">every shape means something, promise</p></div>
+  <div class="head" id="brand" style="margin-top:110px"><div><span class="k">Brand identity</span><h2 class="d">Logos with<br>a backstory</h2></div><p class="hand">every shape means something, promise</p></div>
   <div class="brandrow">
-    <div><div class="card zoom" style="--r:-1deg" data-src="m/logo_avgust.jpg"><img src="m/logo_avgust.jpg" alt="Avgust Timepieces logo" style="aspect-ratio:16/9"></div><p><b>Avgust Timepieces, Cebu</b>Clover, infinity and the letter A in one mark for a luxury watch dealer.</p></div>
-    <div><div class="card zoom" style="--r:1deg" data-src="m/logo_lockedin_grid.jpg"><img src="m/logo_lockedin_grid.jpg" alt="Lockedin logo construction" style="aspect-ratio:16/9"></div><p><b>Lockedin: construction</b>Circle for focus, keyhole for access, hexagon for structure.</p></div>
-    <div><div class="card zoom" style="--r:-.5deg" data-src="m/logo_lockedin_app.jpg"><img src="m/logo_lockedin_app.jpg" alt="Lockedin app icon on a phone" style="aspect-ratio:16/9"></div><p><b>Lockedin: in use</b>The mark as an app icon for a venture studio.</p></div>
+    <div><div class="card zoom" style="--r:-1deg" data-src="m/logo_avgust.jpg"><img loading="lazy" src="m/logo_avgust.jpg" alt="Avgust Timepieces logo" style="aspect-ratio:16/9"></div><p><b>Avgust Timepieces, Cebu</b>Clover, infinity and the letter A in one mark for a luxury watch dealer.</p></div>
+    <div><div class="card zoom" style="--r:1deg" data-src="m/logo_lockedin_grid.jpg"><img loading="lazy" src="m/logo_lockedin_grid.jpg" alt="Lockedin logo construction" style="aspect-ratio:16/9"></div><p><b>Lockedin: construction</b>Circle for focus, keyhole for access, hexagon for structure.</p></div>
+    <div><div class="card zoom" style="--r:-.5deg" data-src="m/logo_lockedin_app.jpg"><img loading="lazy" src="m/logo_lockedin_app.jpg" alt="Lockedin app icon on a phone" style="aspect-ratio:16/9"></div><p><b>Lockedin: in use</b>The mark as an app icon for a venture studio.</p></div>
   </div>
 </div></section>
 
@@ -346,23 +428,77 @@ h2.d{position:relative;display:inline-block}
 <section class="sec blue" id="campaigns"><div class="wrap">
   <div class="head"><div><span class="k">Event identity</span><h2 class="d">GADJA</h2></div><p class="hand" style="color:#ffd84d">a whole year of Carolinian pride, packed into one loud logo</p></div>
   <div class="gad">
-    <div class="card c8 zoom" style="--r:-1deg" data-src="m/gadja_banner.jpg"><img src="m/gadja_banner.jpg" alt="GADJA banner" style="aspect-ratio:2.29"><span class="cap">Banner</span></div>
+    <div class="card c8 zoom" style="--r:-1deg" data-src="m/gadja_banner.jpg"><img loading="lazy" src="m/gadja_banner.jpg" alt="GADJA banner" style="aspect-ratio:2.29"><span class="cap">Banner</span></div>
     <div class="c4" style="align-self:center"><p style="color:#dfe2ff;font-size:17px">GADJA, from the Bisaya words <i>Garbo</i> and <i>Kasadya</i>, is a year-round celebration of Carolinian pride. I built its identity: a sticker-stack logo of boombox, cassette, mic and stars, then teasers, save-the-dates and explainer posts for the event series.</p></div>
-    <div class="card c4 zoom" style="--r:1.5deg" data-src="m/gadja_logo.jpg"><img src="m/gadja_logo.jpg" alt="GADJA logo" style="aspect-ratio:1"><span class="cap">Logo</span></div>
-    <div class="card c4 zoom" style="--r:-2deg" data-src="m/gadja_soon.jpg"><img src="m/gadja_soon.jpg" alt="GADJA coming soon teaser" style="aspect-ratio:1"><span class="cap">Teaser</span></div>
-    <div class="card c4 zoom" style="--r:1deg" data-src="m/gadja_date.jpg"><img src="m/gadja_date.jpg" alt="GADJA save the date, September 27" style="aspect-ratio:1"><span class="cap">Save the date</span></div>
+    <div class="card c4 zoom" style="--r:1.5deg" data-src="m/gadja_logo.jpg"><img loading="lazy" src="m/gadja_logo.jpg" alt="GADJA logo" style="aspect-ratio:1"><span class="cap">Logo</span></div>
+    <div class="card c4 zoom" style="--r:-2deg" data-src="m/gadja_soon.jpg"><img loading="lazy" src="m/gadja_soon.jpg" alt="GADJA coming soon teaser" style="aspect-ratio:1"><span class="cap">Teaser</span></div>
+    <div class="card c4 zoom" style="--r:1deg" data-src="m/gadja_date.jpg"><img loading="lazy" src="m/gadja_date.jpg" alt="GADJA save the date, September 27" style="aspect-ratio:1"><span class="cap">Save the date</span></div>
   </div>
 </div></section>
 
 <section class="sec dark" id="proppickz"><div class="wrap">
   <div class="head"><div><span class="k">Social infographic series</span><h2 class="d">PropPickz</h2></div><p class="hand" style="color:#7dff3a">turning sports-betting math into posts people actually stop for</p></div>
   <div class="pp">
-    <div class="card zoom" style="--r:-1deg" data-src="m/pp_guess.jpg"><img src="m/pp_guess.jpg" alt="Sportsbooks don't guess. Why should you?"><span class="cap">01 Research</span></div>
-    <div class="card zoom" style="--r:1deg" data-src="m/pp_prob.jpg"><img src="m/pp_prob.jpg" alt="Every pick has a probability, 72%"><span class="cap">02 Probability</span></div>
-    <div class="card zoom" style="--r:-.5deg" data-src="m/pp_sims.jpg"><img src="m/pp_sims.jpg" alt="10,000+ simulations"><span class="cap">03 Simulator</span></div>
-    <div class="card zoom" style="--r:1.5deg" data-src="m/pp_xmas.jpg"><img src="m/pp_xmas.jpg" alt="The 12 Days of Pickzmas giveaway"><span class="cap">04 Giveaway</span></div>
-    <div class="card zoom" style="--r:-1.5deg" data-src="m/pp_steps.jpg"><img src="m/pp_steps.jpg" alt="More than a parlay builder, 4 steps"><span class="cap">05 How it works</span></div>
-    <div class="card zoom" style="--r:.5deg" data-src="m/pp_weak.jpg"><img src="m/pp_weak.jpg" alt="Find the weak link, 5-leg check"><span class="cap">06 Evaluator</span></div>
+    <div class="card zoom" style="--r:-1deg" data-src="m/pp_guess.jpg"><img loading="lazy" src="m/pp_guess.jpg" alt="Sportsbooks don't guess. Why should you?"><span class="cap">01 Research</span></div>
+    <div class="card zoom" style="--r:1deg" data-src="m/pp_prob.jpg"><img loading="lazy" src="m/pp_prob.jpg" alt="Every pick has a probability, 72%"><span class="cap">02 Probability</span></div>
+    <div class="card zoom" style="--r:-.5deg" data-src="m/pp_sims.jpg"><img loading="lazy" src="m/pp_sims.jpg" alt="10,000+ simulations"><span class="cap">03 Simulator</span></div>
+    <div class="card zoom" style="--r:1.5deg" data-src="m/pp_xmas.jpg"><img loading="lazy" src="m/pp_xmas.jpg" alt="The 12 Days of Pickzmas giveaway"><span class="cap">04 Giveaway</span></div>
+    <div class="card zoom" style="--r:-1.5deg" data-src="m/pp_steps.jpg"><img loading="lazy" src="m/pp_steps.jpg" alt="More than a parlay builder, 4 steps"><span class="cap">05 How it works</span></div>
+    <div class="card zoom" style="--r:.5deg" data-src="m/pp_weak.jpg"><img loading="lazy" src="m/pp_weak.jpg" alt="Find the weak link, 5-leg check"><span class="cap">06 Evaluator</span></div>
+  </div>
+</div></section>
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="sec" id="video"><div class="vwrap solo">
+  <div class="vtxt"><h2 class="d">Video<br>editing</h2>
+    <p class="hand">sound on, please. tap to play</p>
+    <h3>5G Coffee House</h3>
+    <p>A one-minute commute guide from Ayala to the café door, with location tags and captions.</p></div>
+  <div class="vcard"><div class="clip " data-parts="m/ve_5g_1.bin m/ve_5g_2.bin m/ve_5g_3.bin" data-prev="m/ve_5g_loop.mp4"><video src="m/ve_5g_loop.mp4" poster="m/ve_5g_poster.jpg" data-auto muted loop playsinline preload="none" aria-label="5G Coffee House commute guide"></video><button type="button" class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg><span>Play with sound</span></button></div></div>
+</div></section>
+
+
+
+<section class="sec dark" id="motion">
+  <div class="wrap">
+    <div class="head"><div><span class="k">Motion graphics</span><h2 class="d">Things that<br>move</h2></div><p class="hand" style="color:#f1f0eb">product launches + app walkthroughs, all looping below</p></div>
+    <div class="mot">
+      <figure><video src="m/fino.mp4" poster="m/fino_poster.jpg" data-auto muted loop playsinline preload="none"></video><figcaption><b>Fino</b><span>Personal finance app walkthrough</span></figcaption></figure>
+      <figure><video src="m/vergo.mp4" poster="m/vergo_poster.jpg" data-auto muted loop playsinline preload="none"></video><figcaption><b>VergoCash</b><span>Crypto card launch spot</span></figcaption></figure>
+      <figure><video src="m/vergo1.mp4" poster="m/vergo1_poster.jpg" data-auto muted loop playsinline preload="none"></video><figcaption><b>VergoCash, part 2</b><span>Card features in motion</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<div class="band"><div class="tear-b"></div><div style="height:44px"></div></div>
+
+<section class="sec" id="ai" style="padding-top:60px"><div class="wrap">
+  <div class="head"><div><span class="k">AI video &amp; image prompting</span><h2 class="d">Made with<br>prompts</h2></div><p class="hand">directed, prompted and edited by me</p></div>
+  <div class="ai">
+    <div class="card wolf" style="--r:-.5deg"><video src="m/wolf.mp4" poster="m/wolf_poster.jpg" data-auto muted loop playsinline preload="none"></video><span class="cap" style="opacity:1;transform:none">Alpha Wolf: AI cinematic short</span></div>
+    <div class="card sq zoom" style="--r:2deg" data-src="m/ai_hold.jpg"><img loading="lazy" src="m/ai_hold.jpg" alt="HOLD keycaps illustration"><span class="cap">HOLD</span></div>
+    <div class="card sq zoom" style="--r:-2deg" data-src="m/ai_frog.jpg"><img loading="lazy" src="m/ai_frog.jpg" alt="Frog relaxing on a pool float"><span class="cap">Pool day</span></div>
+    <div class="card sq zoom" style="--r:-1deg" data-src="m/ai_nasadog.jpg"><img loading="lazy" src="m/ai_nasadog.jpg" alt="Dog at a mission control desk"><span class="cap">Mission control</span></div>
+    <div class="card sq zoom" style="--r:1.5deg" data-src="m/ai_orange.jpg"><img loading="lazy" src="m/ai_orange.jpg" alt="Orange character on a gold phone"><span class="cap">Ring ring</span></div>
+    <div class="card sq zoom" style="--r:-1.5deg" data-src="m/ai_ghost.jpg"><img loading="lazy" src="m/ai_ghost.jpg" alt="Soldier walking from an explosion"><span class="cap">Cinematic key art</span></div>
+    <div class="card ban zoom" style="--r:.5deg" data-src="m/ai_unfazed.jpg"><img loading="lazy" src="m/ai_unfazed.jpg" alt="UNFAZED banner"><span class="cap">UNFAZED: banner</span></div>
+  </div>
+  <h3 class="d" style="margin-top:56px">More AI shorts</h3>
+  <div class="aiv">
+    <figure class="card" style="--r:-1deg"><video src="m/aiv1.mp4" poster="m/aiv1_poster.jpg" data-auto muted loop playsinline preload="none"></video></figure>
+    <figure class="card" style="--r:1deg"><video src="m/aiv2.mp4" poster="m/aiv2_poster.jpg" data-auto muted loop playsinline preload="none"></video></figure>
+    <figure class="card" style="--r:.8deg"><video src="m/aiv3.mp4" poster="m/aiv3_poster.jpg" data-auto muted loop playsinline preload="none"></video></figure>
+    <figure class="card" style="--r:-.8deg"><video src="m/aiv4.mp4" poster="m/aiv4_poster.jpg" data-auto muted loop playsinline preload="none"></video></figure>
   </div>
 </div></section>
 
@@ -371,43 +507,9 @@ h2.d{position:relative;display:inline-block}
   <div class="wall paper"><div class="row" id="row1"></div><div class="row rev" id="row2"></div></div>
 </section>
 
-
 <section class="sec" id="pady"><div class="wrap">
   <div class="head"><div><span class="k">Sticker pack · character design</span><h2 class="d">Meet PADY</h2></div><p class="hand">a bear in a bucket hat with a mood for every chat. the tagged ones move ↓</p></div>
   <div class="stk" id="stk"></div>
-</div></section>
-
-<section class="sec dark" id="motion">
-  <div class="wrap">
-    <div class="head"><div><span class="k">Motion graphics</span><h2 class="d">Things that<br>move</h2></div><p class="hand" style="color:#f1f0eb">product launches + app walkthroughs, all looping below</p></div>
-    <div class="mot">
-      <figure><video src="m/fino.mp4" poster="m/fino_poster.jpg" autoplay muted loop playsinline></video><figcaption><b>Fino</b><span>Personal finance app walkthrough</span></figcaption></figure>
-      <figure><video src="m/vergo.mp4" poster="m/vergo_poster.jpg" autoplay muted loop playsinline></video><figcaption><b>VergoCash</b><span>Crypto card launch spot</span></figcaption></figure>
-      <figure><video src="m/vergo1.mp4" poster="m/vergo1_poster.jpg" autoplay muted loop playsinline></video><figcaption><b>VergoCash, part 2</b><span>Card features in motion</span></figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<div class="band"><div class="tear-t"></div><div style="height:70px"></div></div>
-
-<section class="sec" id="ai" style="padding-top:60px"><div class="wrap">
-  <div class="head"><div><span class="k">AI video &amp; image prompting</span><h2 class="d">Made with<br>prompts</h2></div><p class="hand">directed, prompted and edited by me</p></div>
-  <div class="ai">
-    <div class="card wolf" style="--r:-.5deg"><video src="m/wolf.mp4" poster="m/wolf_poster.jpg" autoplay muted loop playsinline></video><span class="cap" style="opacity:1;transform:none">Alpha Wolf: AI cinematic short</span></div>
-    <div class="card sq zoom" style="--r:2deg" data-src="m/ai_hold.jpg"><img src="m/ai_hold.jpg" alt="HOLD keycaps illustration"><span class="cap">HOLD</span></div>
-    <div class="card sq zoom" style="--r:-2deg" data-src="m/ai_frog.jpg"><img src="m/ai_frog.jpg" alt="Frog relaxing on a pool float"><span class="cap">Pool day</span></div>
-    <div class="card sq zoom" style="--r:-1deg" data-src="m/ai_nasadog.jpg"><img src="m/ai_nasadog.jpg" alt="Dog at a mission control desk"><span class="cap">Mission control</span></div>
-    <div class="card sq zoom" style="--r:1.5deg" data-src="m/ai_orange.jpg"><img src="m/ai_orange.jpg" alt="Orange character on a gold phone"><span class="cap">Ring ring</span></div>
-    <div class="card sq zoom" style="--r:-1.5deg" data-src="m/ai_ghost.jpg"><img src="m/ai_ghost.jpg" alt="Soldier walking from an explosion"><span class="cap">Cinematic key art</span></div>
-    <div class="card ban zoom" style="--r:.5deg" data-src="m/ai_unfazed.jpg"><img src="m/ai_unfazed.jpg" alt="UNFAZED banner"><span class="cap">UNFAZED: banner</span></div>
-  </div>
-  <h3 class="d" style="margin-top:56px">More AI shorts</h3>
-  <div class="aiv">
-    <figure class="card" style="--r:-1deg"><video src="m/aiv1.mp4" poster="m/aiv1_poster.jpg" autoplay muted loop playsinline></video></figure>
-    <figure class="card" style="--r:1deg"><video src="m/aiv2.mp4" poster="m/aiv2_poster.jpg" autoplay muted loop playsinline></video></figure>
-    <figure class="card" style="--r:.8deg"><video src="m/aiv3.mp4" poster="m/aiv3_poster.jpg" autoplay muted loop playsinline></video></figure>
-    <figure class="card" style="--r:-.8deg"><video src="m/aiv4.mp4" poster="m/aiv4_poster.jpg" autoplay muted loop playsinline></video></figure>
-  </div>
 </div></section>
 
 <section class="sec" id="social" style="padding-top:20px"><div class="wrap">
@@ -418,9 +520,7 @@ h2.d{position:relative;display:inline-block}
     <div class="stat"><b class="d" data-n="247" data-s="K+">247K+</b><span>combined followers across the pages below</span></div>
   </div>
   <div class="soc">
-    <div class="card c7 zoom" style="--r:-1deg" data-src="m/ve_reels.jpg"><img src="m/ve_reels.jpg" alt="Three short-form video edits" style="aspect-ratio:16/9"><span class="cap">Short-form video editing</span></div>
-    <div class="t c5"><h3 class="d" style="margin-top:0">Video editing</h3><p>Short-form edits built on storytelling, pacing, colour grading and sound design, made for engagement.</p></div>
-    <div class="c12"><h3 class="d" style="margin:40px 0 4px">Pages I've handled</h3></div>
+    <div class="c12"><h3 class="d" style="margin:0 0 4px">Pages I've handled</h3></div>
     <div class="c12 pages" id="pages"></div>
         <div class="t c6" style="margin-top:30px"><h3 class="d" style="margin-top:0">Social media manager</h3><p>Content, captions, pubmats and growth strategy across X, Facebook, Instagram, TikTok and Shopee.</p></div>
     <div class="t c6" style="margin-top:30px"><h3 class="d" style="margin-top:0">Copywriting</h3><p>"Gift of Strength" for Kinetix Lab, published in Clavel Magazine: a Christmas campaign selling fitness as a gift that lasts.</p></div>
@@ -443,6 +543,8 @@ h2.d{position:relative;display:inline-block}
   </div>
 </footer>
 
+<a class="stickcta" id="stickcta" href="#contact">Start a project</a>
+
 <div id="lb" role="dialog" aria-label="Image preview"><img alt=""></div>
 <div id="cur">VIEW</div>
 
@@ -450,13 +552,13 @@ h2.d{position:relative;display:inline-block}
 {
   const art=[["gib1","GIB","Butterfly hour"],["gib7","GIB","Green candle energy"],["gib8","GIB","Smash"],["pweng1","PWENG","Space express"],["pweng6","PWENG","Movie night"],["crumb_viking","CRUMBCAT","Viking (animated)",1],["cock1","COCK","Titan"],["cock7","COCK","Flame cut"],["cock6","COCK","The plan"],["crumb_samurai","CRUMBCAT","Samurai (animated)",1],["coin1","COIN","Vending run"],["coin3","COIN","Found it"],["coin5","COIN","Treasure"],["crumb_space","CRUMBCAT","Astronaut (animated)",1],["mao2","MAO","Bonk"],["mao3","MAO","Bathroom cam"],["mao5","MAO","Late night"]];
   const rot=i=>((i*37)%7-3)*.8;
-  const pol=(a,i)=>`<figure class="pol tape ${a[3]?'':'zoom'}" style="--r:${rot(i)}deg" ${a[3]?'':`data-src="m/${a[0]}.jpg"`}>${a[3]?`<video src="m/${a[0]}.mp4" poster="m/${a[0]}.jpg" autoplay muted loop playsinline></video>`:`<img src="m/${a[0]}.jpg" alt="${a[1]}: ${a[2]}">`}<figcaption><small>${a[1]}</small>${a[2]}</figcaption></figure>`;
+  const pol=(a,i)=>`<figure class="pol tape ${a[3]?'':'zoom'}" style="--r:${rot(i)}deg" ${a[3]?'':`data-src="m/${a[0]}.jpg"`}>${a[3]?`<video src="m/${a[0]}.mp4" poster="m/${a[0]}.jpg" data-auto muted loop playsinline preload="none"></video>`:`<img src="m/${a[0]}.jpg" alt="${a[1]}: ${a[2]}">`}<figcaption><small>${a[1]}</small>${a[2]}</figcaption></figure>`;
   const h1=art.slice(0,9),h2=art.slice(9);
   document.getElementById('row1').innerHTML=[...h1,...h1].map(pol).join('');
   document.getElementById('row2').innerHTML=[...h2,...h2].map((a,i)=>pol(a,i+3)).join('');
 
   const pady=[["clap","Money eyes",1],["ultra","Plus ultra"],["mib","Agent PADY",1],["rocket","To the moon"],["shock","No way",1],["giga","Gigachad"],["freeze","Frozen"],["snore","Zzz",1],["cry","Rekt"],["wake","Morning",1],["bored","Bored"],["balloon","Hi there",1]];
-  document.getElementById('stk').innerHTML=pady.map((p,i)=>`<figure class="st ${p[2]?'':'zoom'}" style="--r:${((i*53)%9-4)*1.1}deg" ${p[2]?'':`data-src="m/pady_${p[0]}.jpg"`}>${p[2]?`<video src="m/pady_${p[0]}.mp4" poster="m/pady_${p[0]}.jpg" autoplay muted loop playsinline></video><span class="tag">GIF</span>`:`<img src="m/pady_${p[0]}.jpg" alt="PADY sticker: ${p[1]}">`}<b>${p[1]}</b></figure>`).join('');
+  document.getElementById('stk').innerHTML=pady.map((p,i)=>`<figure class="st ${p[2]?'':'zoom'}" style="--r:${((i*53)%9-4)*1.1}deg" ${p[2]?'':`data-src="m/pady_${p[0]}.jpg"`}>${p[2]?`<video src="m/pady_${p[0]}.mp4" poster="m/pady_${p[0]}.jpg" data-auto muted loop playsinline preload="none"></video><span class="tag">GIF</span>`:`<img src="m/pady_${p[0]}.jpg" alt="PADY sticker: ${p[1]}">`}<b>${p[1]}</b></figure>`).join('');
   const pages=[["Plasma","@Plasma","X","https://x.com/Plasma","230.2K","Redefining how money moves.","#1f3d33","plasma"],["Kūsho World","@Kusho_World","X","https://x.com/Kusho_World","7,395","Official updates from the Kūsho World storyverse, apps and contributors.","#7a2bd6","kusho"],["zauth","@zauthinc","X","https://x.com/zauthinc","7,349","Cybersecurity for everyone.","#1b1b1b","zauth"],["Aeze Acad","Facebook page","Facebook","https://www.facebook.com/profile.php?id=61586423099271","2.7K","Academic consultant team for research, essays and thesis. 100% recommended (12 reviews).","#2f6fe0","aeze"]];
   document.getElementById('pages').innerHTML=pages.map((p,i)=>`<a class="pg" href="${p[3]}" target="_blank" rel="noopener" style="--c:${p[6]};--r:${[-1,1,-.5,1.2][i]}deg"><div class="cv" style="background-image:url(m/bn_${p[7]}.jpg)"></div><div class="av" style="background-image:url(m/av_${p[7]}.jpg)"></div><div class="bd"><span class="nm">${p[0]}</span><span class="hd">${p[1]} · ${p[2]}</span><p class="bio">${p[5]}</p><div class="fl"><b>${p[4]}</b><span>followers ↗</span></div></div></a>`).join('');
   const svc=["Graphic design","Logo & brand design","Copywriting & content","Search engine optimization","Social media management","Social media & brand strategy","Digital marketing","Video editing"];
@@ -482,15 +584,39 @@ h2.d{position:relative;display:inline-block}
   addEventListener('scroll',()=>{const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
 
   const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if(reduce)document.querySelectorAll('video').forEach(v=>{v.removeAttribute('autoplay');v.pause()});
-  else if('IntersectionObserver' in window){
+  if(!reduce&&'IntersectionObserver' in window){
     const io=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;io.unobserve(en.target);const el=en.target,n=+el.dataset.n,suf=el.dataset.s,t0=performance.now();
       const tick=t=>{const k=Math.min(1,(t-t0)/1200),v=n*(1-(1-k)**3);el.textContent=(n%1?v.toFixed(1):Math.round(v))+suf;if(k<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)}),{threshold:.6});
     document.querySelectorAll('[data-n]').forEach(el=>io.observe(el));
   }
 
+  /* looping clips only run while they are on screen */
+  if(!reduce&&'IntersectionObserver' in window){
+    const vo=new IntersectionObserver(es=>es.forEach(en=>{const v=en.target;if(v.dataset.live)return;if(en.isIntersecting){v.muted=true;v.play().catch(()=>{})}else v.pause()}),{rootMargin:'120px'});
+    document.querySelectorAll('video[data-auto]').forEach(v=>vo.observe(v));
+  }
+
+  /* click a clip: full video, with sound, one at a time */
+  const stop=c=>{const v=c.querySelector('video');if(!v.dataset.live)return;delete v.dataset.live;c.classList.remove('live');v.controls=false;v.loop=true;v.muted=true;v.src=c.dataset.prev;v.load();if(!reduce)v.play().catch(()=>{})};
+  const start=(c,t)=>{const v=c.querySelector('video');document.querySelectorAll('.clip.live').forEach(o=>o!==c&&stop(o));
+    const go=()=>{if(t!=null)v.currentTime=t;v.play().catch(()=>{})};
+    if(!v.dataset.live){v.dataset.live='1';c.classList.add('live');v.loop=false;v.controls=true;v.muted=false;v.src=c.dataset.full;v.onended=()=>stop(c);v.load();v.focus({preventScroll:true});
+      if(t!=null){v.addEventListener('loadedmetadata',()=>{v.currentTime=t},{once:true})}v.play().catch(()=>{});}
+    else if(v.readyState)go();else v.addEventListener('loadedmetadata',go,{once:true})};
+  /* a long video is stored in pieces and joined here; it is fetched once the clip is in view */
+  const join=c=>c._src||(c._src=Promise.all(c.dataset.parts.split(' ').map(u=>fetch(u).then(x=>{if(!x.ok)throw 0;return x.blob()}))).then(b=>{c.dataset.full=URL.createObjectURL(new Blob(b,{type:'video/mp4'}))}).catch(e=>{c._src=null;throw e}));
+  document.querySelectorAll('.clip').forEach(c=>{const pl=c.querySelector('.play'),lab=pl.querySelector('span');
+    if(!c.dataset.parts){pl.onclick=()=>start(c);return}
+    if('IntersectionObserver' in window&&!(navigator.connection&&navigator.connection.saveData)){const po=new IntersectionObserver(es=>{if(es[0].isIntersecting){po.disconnect();join(c).catch(()=>{})}},{threshold:.4});po.observe(c)}
+    pl.onclick=async()=>{lab.textContent='Loading...';try{await join(c);start(c);lab.textContent='Play with sound'}catch(_){lab.textContent='Could not load. Tap to retry'}}});
+
+  /* phone: keep the ask in reach between hero and contact */
+  const sc=document.getElementById('stickcta');let topIn=true,endIn=false;
+  const co=new IntersectionObserver(es=>{es.forEach(en=>{if(en.target.id==='top')topIn=en.isIntersecting;else endIn=en.isIntersecting});sc.classList.toggle('on',!topIn&&!endIn)});
+  co.observe(document.getElementById('top'));co.observe(document.getElementById('contact'));
+
   /* role cycler */
-  const roles=["products",'logos','posters','characters','motion','AI films','stickers','brands'];let ri=0;const cyc=document.getElementById('cyc');
+  const roles=["products",'videos','logos','posters','characters','motion','AI films','stickers','brands'];let ri=0;const cyc=document.getElementById('cyc');
   setInterval(()=>{cyc.classList.add('out');setTimeout(()=>{ri=(ri+1)%roles.length;cyc.textContent=roles[ri];cyc.classList.remove('out')},350)},2000);
 
   /* floating draggable stickers in hero */
@@ -532,11 +658,11 @@ h2.d{position:relative;display:inline-block}
   });
 
   /* footer letters */
-  document.querySelectorAll('.jump').forEach(h=>{h.innerHTML=h.innerHTML.split('<br>').map(l=>[...l].map(c=>c===' '?' ':`<span aria-hidden="true">${c}</span>`).join('')).join('<br>')});
+  document.querySelectorAll('.jump').forEach(h=>{h.innerHTML=h.innerHTML.split('<br>').map(l=>l.split(' ').map(w=>`<span class="w" aria-hidden="true">${[...w].map(c=>`<span>${c}</span>`).join('')}</span>`).join(' ')).join('<br>')});
 
   /* active nav */
   const navs=[...document.querySelectorAll('.links a')];
-  const so=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)navs.forEach(a=>a.classList.toggle('cur',a.getAttribute('href')==='#'+en.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+  const so=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)navs.forEach(a=>{const on=a.getAttribute('href')==='#'+en.target.id;a.classList.toggle('cur',on);if(on)a.parentNode.scrollTo({left:a.offsetLeft-120,behavior:'smooth'})})}),{rootMargin:'-45% 0px -50% 0px'});
   navs.forEach(a=>{const t=document.querySelector(a.getAttribute('href'));if(t)so.observe(t)});
   document.getElementById('copy').onclick=async e=>{try{await navigator.clipboard.writeText('aloyandaymanharold@gmail.com');e.target.textContent='Copied ✓'}catch(_){e.target.textContent='Select the email above'}setTimeout(()=>e.target.textContent='Copy email',2200)};
 }
