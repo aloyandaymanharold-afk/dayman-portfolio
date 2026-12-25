@@ -310,16 +310,11 @@ html{overflow-x:clip}
 #video .head .hand{max-width:none}
 #video{background:#d42a22;color:#fff;padding:clamp(64px,7vw,104px) 0 clamp(72px,8vw,116px)}
 .vwrap{max-width:1560px;margin:0 auto;padding:0 max(2.4vw,16px)}
-#video h2.d{font-size:clamp(48px,7.6vw,104px)}
+#video h2.d{font-size:clamp(40px,8.4vw,136px)}
 #video .head{align-items:center;margin-bottom:clamp(36px,4vw,56px)}
 #video .head .hand{color:#fff;font-size:clamp(26px,2.6vw,36px)}
 #video .scr path{stroke:var(--ink)}
 #video .vcard .clip{border-width:10px}
-.solo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:clamp(32px,6vw,100px);align-items:center;max-width:1240px;padding:0 max(4vw,16px)}
-.solo .hand{font-size:clamp(26px,2.6vw,36px);margin-top:38px;transform:rotate(-2deg);transform-origin:left}
-.solo h3{font-size:clamp(24px,2.4vw,32px);font-weight:800;letter-spacing:-.02em;margin-top:44px}
-.solo .vtxt>p:last-child{font-size:18px;line-height:1.5;max-width:38ch;margin-top:8px}
-@media(max-width:700px){.solo{grid-template-columns:minmax(0,1fr);gap:34px}.solo .hand{margin-top:26px}.solo h3{margin-top:24px}}
 #video .play svg{width:64px;height:64px;padding:17px;background:var(--ink)}
 #video .play span{line-height:64px;font-size:17px}
 #video .vcard b{font-size:clamp(20px,1.8vw,26px)}
@@ -459,12 +454,14 @@ html{overflow-x:clip}
 
 
 
-<section class="sec" id="video"><div class="vwrap solo">
-  <div class="vtxt"><h2 class="d">Video<br>editing</h2>
-    <p class="hand">sound on, please. tap to play</p>
-    <h3>5G Coffee House</h3>
-    <p>A one-minute commute guide from Ayala to the café door, with location tags and captions.</p></div>
-  <div class="vcard"><div class="clip " data-parts="m/ve_5g_1.bin m/ve_5g_2.bin m/ve_5g_3.bin" data-prev="m/ve_5g_loop.mp4"><video src="m/ve_5g_loop.mp4" poster="m/ve_5g_poster.jpg" data-auto muted loop playsinline preload="none" aria-label="5G Coffee House commute guide"></video><button type="button" class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg><span>Play with sound</span></button></div></div>
+<section class="sec" id="video"><div class="vwrap">
+  <div class="head"><div><h2 class="d">Video editing</h2></div><p class="hand">sound on, please. tap any one to play it</p></div>
+  <div class="vrow">
+    <figure class="vcard"><div class="clip " data-parts="m/ve_5g_1.bin m/ve_5g_2.bin m/ve_5g_3.bin" data-prev="m/ve_5g_loop.mp4"><video src="m/ve_5g_loop.mp4" poster="m/ve_5g_poster.jpg" data-auto muted loop playsinline preload="none" aria-label="5G Coffee House"></video><button type="button" class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg><span>Play with sound</span></button></div><figcaption><b>5G Coffee House</b><p>A one-minute commute guide from Ayala to the café door, with location tags and captions.</p><p class="for"><span class="hand">good for</span> cafés, shops, local spots</p></figcaption></figure>
+    <figure class="vcard"><div class="clip " data-full="m/ve_smarter.mp4" data-prev="m/ve_smarter.mp4"><video src="m/ve_smarter.mp4" poster="m/ve_smarter_poster.jpg" data-auto muted loop playsinline preload="none" aria-label="No smarter than you"></video><button type="button" class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg><span>Play with sound</span></button></div><figcaption><b>No smarter than you</b><p>A spoken quote turned into kinetic type, collage and simple icons.</p><p class="for"><span class="hand">good for</span> founder quotes, brand values</p></figcaption></figure>
+    <figure class="vcard"><div class="clip " data-full="m/ve_outcome.mp4" data-prev="m/ve_outcome.mp4"><video src="m/ve_outcome.mp4" poster="m/ve_outcome_poster.jpg" data-auto muted loop playsinline preload="none" aria-label="Sell the outcome"></video><button type="button" class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg><span>Play with sound</span></button></div><figcaption><b>Sell the outcome</b><p>A 21-second sales script told with type, texture and one red.</p><p class="for"><span class="hand">good for</span> coaches, agencies, offers</p></figcaption></figure>
+    <figure class="vcard"><div class="clip " data-full="m/ve_mood.mp4" data-prev="m/ve_mood.mp4"><video src="m/ve_mood.mp4" poster="m/ve_mood_poster.jpg" data-auto muted loop playsinline preload="none" aria-label="Good mood"></video><button type="button" class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg><span>Play with sound</span></button></div><figcaption><b>Good mood</b><p>Talking-head footage with captions designed around the speaker.</p><p class="for"><span class="hand">good for</span> podcasts, personal brands</p></figcaption></figure>
+  </div>
 </div></section>
 
 
